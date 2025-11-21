@@ -1,0 +1,10 @@
+bin/
+*.o
+*.out
+.DS_Store
+.vscode/
+task_processor
+thread_pool_server
+*.o
+*.out
+bin/
